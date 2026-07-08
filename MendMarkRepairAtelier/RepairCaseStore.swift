@@ -1,5 +1,6 @@
 import Foundation
 import SwiftUI
+import Combine
 
 public enum RepairStoreError: LocalizedError, Equatable {
     case forcedSaveFailure

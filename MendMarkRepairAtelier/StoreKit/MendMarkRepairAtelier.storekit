@@ -1,0 +1,24 @@
+{
+  "identifier" : "com.mendmark.repairatelier.storekit.local",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "3.99",
+      "familyShareable" : false,
+      "internalID" : "mendmark-premium-visible-mending",
+      "localizations" : [
+        {
+          "description" : "Unlock advanced visible-mending repair card templates and export themes. Camera, dictation, starter cards, and local saving stay free.",
+          "displayName" : "MendMark Premium Repair Deck",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.mendmark.repairatelier.premium.visiblemending",
+      "referenceName" : "MendMark Premium Repair Deck",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : true, "_locale" : "en_US", "_storefront" : "USA" },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 4, "minor" : 0 }
+}
