@@ -1,0 +1,9 @@
+{
+  "schema_version": "appfactory.ios_package_manifest.v1",
+  "product_name": "MendMark Repair Atelier",
+  "bundle_id": "com.mendmark.repairatelier",
+  "locale": "en-US",
+  "platform": "iOS",
+  "xcodeproj": "MendMarkRepairAtelier.xcodeproj",
+  "privacy_summary_ref": "Docs/PrivacyPolicy.md"
+}
